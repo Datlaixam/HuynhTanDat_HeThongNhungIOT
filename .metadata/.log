@@ -1,0 +1,48 @@
+!SESSION 2026-02-24 15:40:27.597 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-24 15:40:39.673
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-24 15:40:39.676
+!MESSAGE Log4j2 initialized with config file C:\filestm32\N22DCVT025_HuynhTanDat\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-24 15:40:49.820
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-02-25 21:39:47.371 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-25 21:40:05.563
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-25 21:40:05.570
+!MESSAGE Log4j2 initialized with config file C:\filestm32\N22DCVT025_HuynhTanDat\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-25 21:40:39.265
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 21:42:50.830
+!MESSAGE Indexed 'Bai5_NgoaiviGPIO' (3 sources, 53 headers) in 3.68 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 21:54:33.348
+!MESSAGE Indexed 'Bai5_NgoaiviGPIO' (2 sources, 53 headers) in 1.52 sec: 1,952 declarations; 2,861 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 22:03:51.835
+!MESSAGE Indexed 'bai5_GPIO' (2 sources, 53 headers) in 1.17 sec: 1,952 declarations; 2,861 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 22:14:28.261
+!MESSAGE Indexed 'bai6_thuvienGPIO' (2 sources, 53 headers) in 2.36 sec: 1,952 declarations; 2,861 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 22:28:24.209
+!MESSAGE Indexed 'bai8_cauhinhngatchochanGPIO' (3 sources, 53 headers) in 0.54 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-25 22:39:27.108
+!MESSAGE Indexed 'bai9_tongquanvengoaiviSPI' (2 sources, 53 headers) in 0.646 sec: 1,952 declarations; 2,861 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
